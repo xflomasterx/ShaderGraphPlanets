@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: VulcanusMat
+  m_Shader: {fileID: -6465566751694194690, guid: 59d6de76358311e419919e7290e82c96, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 1
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: _Scale
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlphaTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMapping_4f03fef0af9e480093535b04a91bf50b_Heightmap_1_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BeachHeight: 0.036
+    - _ElevationScale: 0.49
+    - _EnableExternalAlpha: 0
+    - _ErosionCurve: 0.9
+    - _Float_2: 0
+    - _GrassCold: 0
+    - _MountainBorder: 0.333
+    - _MountainCurve: 2
+    - _NormalsStrength: 179.41
+    - _OceanHeight: 0.413
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RiverScale: 2.25
+    - _RiverWidth: 0.0018
+    - _Rotation: 6018.69
+    - _Scale: 2.65
+    - _ShallowWaterDepth: 0.2
+    - _SnowBorder: 0.233
+    - _SnowPower: 2
+    - _TempHeightWeight: 0.5
+    - _TempYweight: 1.44
+    - _X_shift: 12
+    - _X_shift_dry: 2.18
+    - _X_shift_temp: 10.33
+    - _Y_shift: 9.8
+    - _Y_shift_dry: 1.41
+    - _Y_shift_temp: -3.08
+    - _ZWrite: 0
+    - _Z_shift: 19.2
+    - _Z_shift_Dry: 1.4
+    - _Z_shift_temp: 6.55
+    - _beachheight: 0.011
+    - _cloudpower: 0.8
+    - _cloudrotation: 435.4
+    - _cloudshift: 0.55
+    - _mount_border: 0.6
+    - _rotation: 455.29
+    - _scale: 1
+    - _shallow_water_depth: 0.03
+    - _snowPower: 0.8
+    - _snowborderHeight: 0
+    - _tempHeightWeight: 1
+    - _tempYweight: 1.5
+    - _tmp: 49.93
+    m_Colors:
+    - White: {r: 1, g: 1, b: 1, a: 1}
+    - _BeachC: {r: 0.509434, g: 0.0936297, b: 0.03604485, a: 1}
+    - _BeachCold: {r: 0.16037738, g: 0.073380224, b: 0.13137832, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _ColorA: {r: 0.20461018, g: 0.28924114, b: 0.3584906, a: 0}
+    - _ColorB: {r: 0.7176471, g: 0.6901961, b: 0.5176471, a: 0}
+    - _ColorC: {r: 0.48369217, g: 0.6509434, b: 0.24256852, a: 0}
+    - _DeepOceanC: {r: 0.47058824, g: 0.023529412, b: 0.03137255, a: 1}
+    - _DryColdGrass: {r: 0.3289293, g: 0.4245283, b: 0.27033642, a: 0}
+    - _DryGrass: {r: 0.8490566, g: 0.8009968, b: 0.62077254, a: 1}
+    - _GrassCold: {r: 0.12188502, g: 0.31132078, b: 0.29237723, a: 0}
+    - _GrassHot: {r: 0.6226415, g: 0.4675298, b: 0.36124957, a: 0}
+    - _LandColdC: {r: 0.1716358, g: 0.19712308, b: 0.2735849, a: 1}
+    - _LandDryColdC: {r: 0.3301887, g: 0.28251502, b: 0.18534176, a: 1}
+    - _LandDryHotC: {r: 0.6886792, g: 0.35928264, b: 0.13968495, a: 1}
+    - _LandHotC: {r: 0.2830189, g: 0.22027414, b: 0.26061004, a: 1}
+    - _MountainC: {r: 0.46226418, g: 0.24531898, b: 0.13737096, a: 1}
+    - _MountainHotC: {r: 0.4056604, g: 0.3556627, b: 0.1473389, a: 1}
+    - _Mountaincolor: {r: 0.3490566, g: 0.23971666, b: 0.067506224, a: 1}
+    - _MountaincolorHot: {r: 0.13091955, g: 0.14850576, b: 0.17, a: 1}
+    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShallowWaterC: {r: 0.7921569, g: 0.4862745, b: 0, a: 1}
+    - _SnowC: {r: 0.4716981, g: 0.44312787, b: 0.29147384, a: 1}
+    - _beachCold: {r: 0.4528302, g: 0.4244393, b: 0.39088646, a: 1}
+    - _cloudcolor: {r: 1, g: 1, b: 1, a: 0}
+    - _shallow_water_color: {r: 0.41865435, g: 0.5532865, b: 0.6037736, a: 1}
+    - _snowcolor: {r: 0.6034621, g: 0.64649945, b: 0.6698113, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &8229166677740750289
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10
